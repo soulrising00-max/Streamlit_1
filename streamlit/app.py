@@ -6,13 +6,13 @@ import pandas as pd
 # Load model and transformers
 @st.cache_resource
 def load_models():
-    with open("streamlit\\svm_model.pkl", "rb") as f:
+    with open("streamlit/svm_model.pkl", "rb") as f:
         model = pickle.load(f)
 
-    with open("streamlit\\le_transformer.pkl", "rb") as f:
+    with open("streamlit/le_transformer.pkl", "rb") as f:
         le = pickle.load(f)
 
-    with open("streamlit\\scaler_transformer.pkl", "rb") as f:
+    with open("streamlit/scaler_transformer.pkl", "rb") as f:
         scaler = pickle.load(f)
 
     return model, le, scaler
